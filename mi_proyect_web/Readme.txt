@@ -1,53 +1,43 @@
-TRABAJO 1 - BACKEND  
-INACAP  
+# Proyecto Django Backend - Djangotemplates
 
-Autor: Eduardo Elbascur  
-Asignatura: Programación Backend  
-Institución: INACAP  
-Repositorio: https://github.com/EELBASCU/Trabajo-1-BackEnd.git  
-Fecha: Agosto 2025  
+Repositorio: https://github.com/EELBASCU/Trabajo-2-BackEnd
 
-Descripción:  
-Este proyecto corresponde al primer trabajo práctico de la asignatura de Backend.  
-Consiste en la implementación de una aplicación web básica utilizando Python.  
-El objetivo es aplicar conceptos fundamentales de programación del lado del servidor,  
-manejo de rutas, procesamiento de datos y generación dinámica de contenido.  
+## 1. Clonar el repositorio
+git clone https://github.com/EELBASCU/Trabajo-2-BackEnd
+cd backend
 
-Tecnologías utilizadas:  
-- Python 3  
-- HTML básico  
+## 2. Crear el ambiente virtual
 
-Estructura del proyecto:  
-mi_proyect_web/  
-├── index.html  
-├── main.py  
+**Windows:**  
+python -m venv .venv
 
-Instrucciones de uso:  
-1. Clonar el repositorio:  
-   git clone https://github.com/EELBASCU/Trabajo-1-BackEnd.git  
+**Linux/macOS:**  
+python3 -m venv .venv
 
-2. Acceder a la carpeta del proyecto:  
-   cd Trabajo-1-BackEnd/mi_proyect_web  
+## 3. Activar el ambiente virtual
 
-3. Ejecutar el archivo principal:  
-   python main.py  
+**Windows:**  
+.\.venv\Scripts\Activate
 
-Requisitos:  
-- Python 3 instalado  
-- (Opcional) Crear entorno virtual:  
-   python -m venv env  
-   source env/bin/activate (Linux/macOS)  
-   .\env\Scripts\activate (Windows)  
+**macOS/Linux:**  
+source .venv/bin/activate
 
-- Instalar dependencias (si se incluye requirements.txt):  
-   pip install -r requirements.txt  
+## 4. Instalar dependencias (si no están instaladas)  
+pip install -r requirements.txt
 
-Mejoras futuras:  
-- Agregar validaciones de entrada  
-- Modularizar el código en carpetas separadas  
-- Implementar persistencia de datos  
-- Documentar funciones y clases  
-- Integrar pruebas unitarias  
+## 5. Aplicar migraciones (en caso de que no esté aplicado el sqllite3)  
+python manage.py migrate
 
-Contacto:  
-Perfil de GitHub: https://github.com/EELBASCU
+## 6. Ejecutar el servidor  
+python manage.py runserver
+
+## 7. Acceder al admin  
+Copia el siguiente enlace en tu navegador:  
+http://127.0.0.1:8000/admin/
+
+**Usuario: inacap  
+**Password: inacap
+
+---
+
+Muchas gracias por revisar mi proyecto!
